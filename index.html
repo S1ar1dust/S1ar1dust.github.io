@@ -1,5 +1,15 @@
 <!doctype html>
 <html lang="en" data-bs-theme="light">
+  <div id="navbar-placeholder"></div>
+
+  <script>
+    fetch('header.html')
+      .then(response => response.text())
+      .then(data => {
+        document.getElementById('navbar-placeholder').innerHTML = data;
+      });
+  </script>
+
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -8,36 +18,6 @@
     <link rel="stylesheet" href="styles.css">
   </head>
   <body>
-    <nav class="navbar lg:navbar-expand bg-1" data-bs-theme="dark">
-      <div class="container">
-        <a class="navbar-brand" href="s1ar1dust.github.io">Home</a>
-        <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-          <span class="navbar-toggler-icon" aria-hidden="true"></span>
-        </button>
-        <dialog class="drawer drawer-end" tabindex="-1" id="navbarSupportedContent" aria-labelledby="navbarSupportedContentLabel">
-          <div class="drawer-header">
-            <h5 class="drawer-title" id="navbarSupportedContentLabel">Menu</h5>
-            <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
-          </div>
-          <div class="drawer-body">
-            <ul class="navbar-nav me-auto mb-2 lg:mb-0">
-              <li class="nav-item">
-                <button class="nav-link" type="button" data-bs-toggle="menu" aria-expanded="false">
-                  Menu
-                </button>
-                <div class="menu">
-                  <a class="menu-item" href="https://github.com/S1ar1dust">My github profile</a>
-                  <a class="menu-item" href="resume.html">Resume</a>
-                  <hr class="menu-divider">
-                  <a class="menu-item" href="#">Cute cat pictures</a>
-                </div>
-              </li>
-            </ul>
-          </div>
-        </dialog>
-      </div>
-    </nav>
-
     <div class="container my-5">
       <h1>Hello my name is Jared Esquivel</h1>
       <div class="lg:col-8 px-0">
